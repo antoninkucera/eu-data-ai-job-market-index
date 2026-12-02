@@ -1,0 +1,34 @@
+group,skill_id,skill_name,category,job_count,penetration_pct
+hyperscalers,aws,AWS,Cloud,2908,9.78
+hyperscalers,azure,Microsoft Azure,Cloud,2760,9.28
+hyperscalers,gcp,Google Cloud Platform,Cloud,2105,7.08
+data_platforms,databricks,Databricks,Cloud,2096,7.05
+data_platforms,snowflake_db,Snowflake,Cloud,1367,4.6
+data_platforms,bigquery,BigQuery,Cloud,544,1.83
+data_platforms,ms_fabric,Microsoft Fabric,Cloud,317,1.07
+data_platforms,redshift,Amazon Redshift,Cloud,293,0.99
+data_platforms,duckdb,DuckDB,Database,13,0.04
+top_technologies,python,Python,Programming,7247,24.38
+top_technologies,sql,SQL,Programming,5357,18.02
+top_technologies,ai_agents,AI Agents / Agentic AI,AI/ML,4184,14.07
+top_technologies,data_governance,Data Governance & Quality,Business,3536,11.89
+top_technologies,genai,GenAI / Generative AI,AI/ML,3435,11.55
+top_technologies,llm,LLM / Large Language Models,AI/ML,3426,11.52
+top_technologies,aws,AWS,Cloud,2908,9.78
+top_technologies,azure,Microsoft Azure,Cloud,2760,9.28
+top_technologies,excel,Excel,Business,2353,7.91
+top_technologies,evals_observability,MLOps / Evals & Observability,MLOps,2192,7.37
+top_technologies,powerbi,Power BI,Business,2141,7.2
+top_technologies,gcp,Google Cloud Platform,Cloud,2105,7.08
+top_technologies,databricks,Databricks,Cloud,2096,7.05
+top_technologies,r,R,Programming,2034,6.84
+top_technologies,spark,Apache Spark,Framework,2003,6.74
+top_technologies,rag,RAG (Retrieval-Augmented Generation),AI/ML,1705,5.73
+top_technologies,snowflake_db,Snowflake,Cloud,1367,4.6
+top_technologies,java,Java,Programming,1288,4.33
+top_technologies,tableau,Tableau,Business,1190,4.0
+top_technologies,pytorch,PyTorch,Framework,1119,3.76
+top_technologies,kubernetes,Kubernetes,MLOps,1074,3.61
+top_technologies,computer_vision,Computer Vision,AI/ML,1070,3.6
+top_technologies,docker,Docker,MLOps,1029,3.46
+top_technologies,nlp,Natural Language Processing,AI/ML,815,2.74

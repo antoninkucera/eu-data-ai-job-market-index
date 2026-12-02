@@ -1,0 +1,22 @@
+category_id,canonical_name,domain,track,job_count,market_share_pct,senior_plus_pct,remote_pct,top_3_skills,top_3_technologies
+data_analyst,Data Analyst,Analytics & DS,IC,19948,67.09,27.2,20.0,SQL; Excel; Python,AWS; Microsoft Azure; Apache Spark
+ai_developer,AI Developer,AI/ML,IC,4678,15.73,53.4,18.5,Python; AI Agents / Agentic AI; LLM / Large Language Models,MLOps / Evals & Observability; AWS; Microsoft Azure
+data_scientist,Data Scientist,Analytics & DS,IC,997,3.35,42.0,19.5,Python; SQL; LLM / Large Language Models,MLOps / Evals & Observability; PyTorch; Apache Spark
+ml_engineer,Machine Learning Engineer,AI/ML,IC,811,2.73,49.8,18.0,Python; AI Agents / Agentic AI; LLM / Large Language Models,MLOps / Evals & Observability; AWS; Microsoft Azure
+data_engineer,Data Engineer,Data Engineering,IC,731,2.46,32.6,19.7,Python; SQL; Data Governance & Quality,Apache Spark; AWS; Microsoft Azure
+data_architect,Data Architect,Data Engineering,IC,554,1.86,95.7,15.9,Python; LLM / Large Language Models; AI Agents / Agentic AI,Microsoft Azure; Databricks; AWS
+ai_product_manager,AI / Data Product Manager,Product,IC,439,1.48,88.8,16.3,AI Agents / Agentic AI; GenAI / Generative AI; SQL,MLOps / Evals & Observability; Databricks; Microsoft Azure
+director_vp_data_ai,Director / VP of Data & AI,Executive,Management,409,1.38,100.0,16.0,Data Governance & Quality; AI Agents / Agentic AI; Python,MLOps / Evals & Observability; Microsoft Azure; AWS
+research_scientist,Research Scientist (AI/ML),AI/ML,IC,329,1.11,37.1,6.0,LLM / Large Language Models; Python; AI Agents / Agentic AI,PyTorch; MLOps / Evals & Observability; Kubernetes
+team_lead_data_ai,Team Lead (Data/AI),Management,Management,172,0.58,98.8,16.7,Python; SQL; Data Governance & Quality,AWS; Apache Spark; MLOps / Evals & Observability
+bi_developer,BI Developer / Analyst,Analytics & DS,IC,158,0.53,38.0,0.0,SQL; Power BI; Python,AWS; Microsoft Azure; Databricks
+data_science_manager,Data Science / ML Manager,Management,Management,117,0.39,100.0,12.9,AI Agents / Agentic AI; Python; LLM / Large Language Models,MLOps / Evals & Observability; Apache Spark; AWS
+mlops_engineer,MLOps Engineer,Data Engineering,IC,97,0.33,54.6,0.0,Python; SQL; LLM / Large Language Models,MLOps / Evals & Observability; Kubernetes; Google Cloud Platform
+head_of_ai_data,Head of AI / Data,Executive,Management,92,0.31,95.7,16.7,GenAI / Generative AI; AI Agents / Agentic AI; Data Governance & Quality,MLOps / Evals & Observability; AWS; Apache Spark
+bi_analytics_manager,BI / Analytics Manager,Management,Management,71,0.24,100.0,50.0,Data Governance & Quality; SQL; Power BI,Databricks; Snowflake; AWS
+engineering_manager_ai_data,Engineering Manager (AI/Data),Management,Management,70,0.24,100.0,23.5,Python; Data Governance & Quality; SQL,Databricks; Apache Spark; Snowflake
+analytics_engineer,Analytics Engineer,Data Engineering,IC,15,0.05,26.7,0.0,SQL; Python; Data Governance & Quality,dbt; Snowflake; BigQuery
+computer_vision_engineer,Computer Vision Engineer,AI/ML,IC,13,0.04,0.0,0.0,Computer Vision,
+nlp_engineer,NLP Engineer,AI/ML,IC,13,0.04,0.0,0.0,Natural Language Processing,
+chief_data_ai_officer,Chief Data / AI Officer (CDO/CAIO),Executive,Management,9,0.03,100.0,100.0,,
+llm_engineer,LLM / GenAI Engineer,AI/ML,IC,8,0.03,25.0,0.0,GenAI / Generative AI; Python; LLM / Large Language Models,Kubernetes; LangChain; Docker
