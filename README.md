@@ -2,8 +2,8 @@
 
 Open aggregated summary dataset tracking enterprise demand across **21 canonical AI, ML, Data Science, BI, and Data Engineering roles**, cloud platforms, and **30+ monitored countries** (including EU TOP 25 enterprise employers, US, UK, CH, CA).
 
-- **Latest Snapshot**: `2026-11-30`
-- **Total Active Postings (Monitored Perimeter)**: `27,529`
+- **Latest Snapshot**: `2026-12-07`
+- **Total Active Postings (Monitored Perimeter)**: `33,138` across `1,490` active hiring companies
 - **Live Interactive Explorer**: [vector87.com](https://vector87.com/)
 
 > **Note on Scope & IP**: This repository publishes **aggregated, read-only summary statistics** (percentages and counts) for research, benchmarking, and analysis. Scraping pipelines, career portal URLs, and raw job postings are not included.
@@ -12,9 +12,12 @@ Open aggregated summary dataset tracking enterprise demand across **21 canonical
 
 ## Included Files
 
-1. [`data/roles_demand_summary.csv`](data/roles_demand_summary.csv) - Demand share, seniority ratio, remote share, and top skills/technologies across 21 canonical roles. Full interactive profiles: [vector87.com/roles/](https://vector87.com/roles/)
-2. [`data/tech_stack_penetration.csv`](data/tech_stack_penetration.csv) - Enterprise job posting penetration across cloud hyperscalers (AWS, Azure, GCP), data platforms (Databricks, Snowflake, BigQuery, dbt), and core tools. Live comparison: [vector87.com/cloud-tech/](https://vector87.com/cloud-tech/)
-3. [`data/country_job_counts.csv`](data/country_job_counts.csv) - Active AI/Data postings and hiring employer counts across monitored countries. Country rankings & relocation matrix: [vector87.com/places/](https://vector87.com/places/)
+1. [`data/q4_2026_country_benchmark.csv`](data/q4_2026_country_benchmark.csv) - Country-level active postings, hiring company counts, seniority split (Junior/Mid/Senior+), and work-mode breakdown (`2026-12-07` snapshot).
+2. [`data/q4_2026_role_seniority_benchmark.csv`](data/q4_2026_role_seniority_benchmark.csv) - Role-level demand share, Junior vs. Senior+ squeeze, and explicit Remote/Hybrid flexibility across 20 active canonical roles.
+3. [`data/q4_2026_skills_us_vs_europe.csv`](data/q4_2026_skills_us_vs_europe.csv) - Top 35 parsed skills and platforms comparing US vs. European enterprise demand.
+4. [`data/roles_demand_summary.csv`](data/roles_demand_summary.csv) - Demand share, seniority ratio, remote share, and top skills/technologies across 21 canonical roles. Full interactive profiles: [vector87.com/roles/](https://vector87.com/roles/)
+5. [`data/tech_stack_penetration.csv`](data/tech_stack_penetration.csv) - Enterprise job posting penetration across cloud hyperscalers (AWS, Azure, GCP), data platforms (Databricks, Snowflake, BigQuery, dbt), and core tools. Live comparison: [vector87.com/cloud-tech/](https://vector87.com/cloud-tech/)
+6. [`data/country_job_counts.csv`](data/country_job_counts.csv) - Active AI/Data postings and hiring employer counts across monitored countries. Country rankings & relocation matrix: [vector87.com/places/](https://vector87.com/places/)
 
 ---
 

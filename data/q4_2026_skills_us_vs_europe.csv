@@ -1,0 +1,36 @@
+skill_name,category,total_jobs,us_jobs,europe_jobs
+Python,Programming,2420,283,1887
+SQL,Programming,1870,205,1458
+AI Agents / Agentic AI,AI/ML,1746,310,1299
+Data Governance & Quality,Business,1442,173,1105
+GenAI / Generative AI,AI/ML,1312,187,1002
+LLM / Large Language Models,AI/ML,1129,151,867
+Microsoft Azure,Cloud,1112,145,849
+Excel,Business,1088,145,788
+AWS,Cloud,1081,107,831
+Power BI,Business,978,109,768
+MLOps / Evals & Observability,MLOps,808,97,636
+Databricks,Cloud,776,70,604
+R,Programming,764,86,598
+Google Cloud Platform,Cloud,705,65,569
+RAG (Retrieval-Augmented Generation),AI/ML,608,68,471
+Apache Spark,Framework,579,45,449
+Snowflake,Cloud,576,117,391
+Computer Vision,AI/ML,516,49,418
+Java,Programming,488,119,333
+Tableau,Business,426,45,314
+Kubernetes,MLOps,413,48,318
+Docker,MLOps,402,51,308
+PyTorch,Framework,297,24,251
+Apache Airflow,Framework,279,30,211
+dbt,Framework,273,31,203
+LangChain,Framework,244,24,206
+Natural Language Processing,AI/ML,238,13,194
+TensorFlow,Framework,229,13,192
+Fine-Tuning,AI/ML,216,56,147
+BigQuery,Cloud,212,26,163
+LangGraph,Framework,193,31,146
+Vector Databases,Database,188,17,137
+Looker,Business,164,13,144
+scikit-learn,Framework,164,15,134
+pandas,Framework,153,10,129
