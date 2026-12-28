@@ -19,6 +19,16 @@ Open aggregated summary dataset tracking enterprise demand across **21 canonical
 5. [`data/tech_stack_penetration.csv`](data/tech_stack_penetration.csv) - Enterprise job posting penetration across cloud hyperscalers (AWS, Azure, GCP), data platforms (Databricks, Snowflake, BigQuery, dbt), and core tools. Live comparison: [vector87.com/cloud-tech/](https://vector87.com/cloud-tech/)
 6. [`data/country_job_counts.csv`](data/country_job_counts.csv) - Active AI/Data postings and hiring employer counts across monitored countries. Country rankings & relocation matrix: [vector87.com/places/](https://vector87.com/places/)
 
+### IT Labor Market Macro & AI Capability Benchmarks (`data/it-market/`)
+
+Harmonized `OPEN_LICENSE` official labor-market series and empirical AI benchmark tables backing the live analysis at [vector87.com/it-market/](https://vector87.com/it-market/) ([Czech edition](https://vector87.com/cs/it-market/)):
+
+7. [`data/it-market/macro_it_job_postings_index_2020_2026.csv`](data/it-market/macro_it_job_postings_index_2020_2026.csv) - Monthly US & Germany job postings index (`Feb 2020 = 100`) for Data & Analytics, Software Development, and the whole job market (Indeed Hiring Lab, `CC BY 4.0`, 166 rows).
+8. [`data/it-market/macro_it_employment_trajectories_2019_2026.csv`](data/it-market/macro_it_employment_trajectories_2019_2026.csv) - Working IT specialists across EU-27 and Czechia (Eurostat, `CC BY 4.0`) plus US computer systems design payrolls (US BLS, `Public Domain`, 22 rows).
+9. [`data/it-market/macro_country_it_economy_latest.csv`](data/it-market/macro_country_it_economy_latest.csv) - Country-level ICT specialist share, enterprise AI adoption, vacancy rates, and ICT services exports/wages (`OPEN_LICENSE`, 240 rows).
+10. [`data/it-market/metr_ai_verifiable_task_horizons.csv`](data/it-market/metr_ai_verifiable_task_horizons.csv) - Frontier AI model `80%` and `50%` verifiable task-completion time horizons (METR, `CC BY 4.0`, 18 SOTA models).
+11. [`data/it-market/vector87_genai_in_traditional_data_roles_summary.csv`](data/it-market/vector87_genai_in_traditional_data_roles_summary.csv) - Summary of GenAI required vs. mentioned across traditional non-AI data roles (`2026-12-13` snapshot, 7 rows). Study: [vector87.com/research/ai-skills-traditional-data-roles/](https://vector87.com/research/ai-skills-traditional-data-roles/)
+
 ---
 
 ## Snapshot Highlights (2026-11-30)
