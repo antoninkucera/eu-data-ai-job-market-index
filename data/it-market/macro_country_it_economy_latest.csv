@@ -1,0 +1,241 @@
+geo_code,indicator_id,title_en,period,value,unit,yoy_change_pct,source_id,source_label,license,reference_url
+AT,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.8,%,-22.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,29.95,%,47.76,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_ict_services_balance_meur,Net IT services export balance,2025,38.0,MIO_EUR,116.24,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_ict_services_exports_meur,IT & software services exported abroad,2025,12344.0,MIO_EUR,11.87,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,12306.0,MIO_EUR,9.21,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.4,%,1.89,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_ict_specialists_ths,Working IT specialists across all industries,2025,242.1,thousand_persons,2.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+AT,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.6,%,-16.13,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,3.5,%,-14.63,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,34.54,%,39.78,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_ict_services_balance_meur,Net IT services export balance,2025,533.0,MIO_EUR,-46.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_ict_services_exports_meur,IT & software services exported abroad,2025,21379.0,MIO_EUR,6.39,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,20846.0,MIO_EUR,9.12,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.9,%,3.51,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_ict_specialists_ths,Working IT specialists across all industries,2025,302.3,thousand_persons,5.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BE,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,4.2,%,-10.64,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,0.8,%,14.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,8.55,%,32.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_ict_services_balance_meur,Net IT services export balance,2025,3293.8,MIO_EUR,8.99,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_ict_services_exports_meur,IT & software services exported abroad,2025,4379.4,MIO_EUR,7.96,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,1085.6,MIO_EUR,4.94,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.8,%,4.35,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_ict_specialists_ths,Working IT specialists across all industries,2025,141.5,thousand_persons,4.66,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+BG,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.5,%,-16.67,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CA,ihl_data_postings_idx,Data & analytics job postings vs. Feb 2020,2026-12,88.71,index_2020_02_100,-8.98,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+CA,ihl_it_systems_postings_idx,Indeed Hiring Lab: IT Systems & Solutions job postings index (Feb 2020 = 100),2026-12,87.37,index_2020_02_100,-4.62,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+CA,ihl_software_postings_idx,Software development postings vs. Feb 2020,2026-12,75.23,index_2020_02_100,-11.56,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+CA,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,111.22,index_2020_02_100,7.75,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.5,%,-6.25,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_ict_services_balance_meur,Net IT services export balance,2025,1716.1,MIO_EUR,-29.84,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_ict_services_exports_meur,IT & software services exported abroad,2025,22155.8,MIO_EUR,0.17,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,20439.7,MIO_EUR,3.9,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.9,%,3.51,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_ict_specialists_ths,Working IT specialists across all industries,2025,284.0,thousand_persons,3.16,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CH,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.2,%,4.76,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_computer_exports_mczk,Software & computer engineering exports,2025,136845.6,MCZK,5.97,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_ict_exports_domestic_mczk,Czechia ICT services exports by domestic-controlled enterprises (CZK million),2025,78057.5,MCZK,30.38,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_ict_exports_foreign_mczk,Czechia ICT services exports by foreign-controlled enterprises (CZK million),2025,108785.8,MCZK,-6.14,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_ict_exports_mczk,Czech IT & telecom services exports,2025,186992.2,MCZK,6.3,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_ict_imports_mczk,Czechia ICT services imports (CZK million),2025,128249.8,MCZK,11.33,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_nace_j_annual_fte_ths,"Czechia Section J annual registered employees (FTE, thousand)",2022,134.6,thousand_fte,3.78,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_nace_j_fte_ths,Employees in the Czech IT & media sector,2026-Q3,137.024,thousand_fte,-1.31,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_nace_j_wage_czk,Average gross monthly wage in Czech IT,2026-Q3,89446.3,CZK,3.75,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_total_fte_ths,"Czechia total economy registered employees (FTE, thousand)",2026-Q3,4056.508,thousand_fte,0.78,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,csu_total_wage_czk,"Czechia total economy average gross monthly wage (FTE, CZK)",2026-Q3,50463.2,CZK,5.8,csu_opendata,Český statistický úřad,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.9,%,-40.63,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,17.6,%,56.31,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_ict_services_balance_meur,Net IT services export balance,2025,2372.2,MIO_EUR,-1.73,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_ict_services_exports_meur,IT & software services exported abroad,2025,7625.4,MIO_EUR,8.2,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,5253.2,MIO_EUR,13.37,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.7,%,4.44,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_ict_specialists_ths,Working IT specialists across all industries,2025,248.2,thousand_persons,5.8,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.9,%,-43.75,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.8,%,-12.5,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,25.97,%,31.49,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_ict_services_balance_meur,Net IT services export balance,2025,-9742.0,MIO_EUR,7.41,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_ict_services_exports_meur,IT & software services exported abroad,2025,52545.0,MIO_EUR,3.05,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,62287.0,MIO_EUR,1.26,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.5,%,7.84,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_ict_specialists_ths,Working IT specialists across all industries,2025,2319.1,thousand_persons,6.16,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.5,%,-44.44,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DE,ihl_data_postings_idx,Data & analytics job postings vs. Feb 2020,2026-12,65.3,index_2020_02_100,-27.28,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+DE,ihl_it_systems_postings_idx,Indeed Hiring Lab: IT Systems & Solutions job postings index (Feb 2020 = 100),2026-12,75.44,index_2020_02_100,-23.11,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+DE,ihl_software_postings_idx,Software development postings vs. Feb 2020,2026-12,46.47,index_2020_02_100,-17.68,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+DE,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,103.31,index_2020_02_100,-10.03,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,42.03,%,52.39,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_ict_services_balance_meur,Net IT services export balance,2025,-2247.2,MIO_EUR,-75.7,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_ict_services_exports_meur,IT & software services exported abroad,2025,9564.3,MIO_EUR,7.74,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,11811.5,MIO_EUR,16.3,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.7,%,-1.72,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_ict_specialists_ths,Working IT specialists across all industries,2025,175.5,thousand_persons,-0.96,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+DK,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,3.2,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,0.9,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,20.27,%,79.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_ict_services_balance_meur,Net IT services export balance,2025,11594.0,MIO_EUR,22.08,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_ict_services_exports_meur,IT & software services exported abroad,2025,23566.0,MIO_EUR,11.78,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,11972.0,MIO_EUR,3.35,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.8,%,2.13,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_ict_specialists_ths,Working IT specialists across all industries,2025,1060.9,thousand_persons,3.75,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.0,%,-28.57,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+ES,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,145.01,index_2020_02_100,-2.15,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.0,%,-13.04,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,19.95,%,48.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_ict_services_balance_meur,Net IT services export balance,2025,330527.0,MIO_EUR,9.55,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_ict_services_exports_meur,IT & software services exported abroad,2025,635914.2,MIO_EUR,8.11,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,305387.1,MIO_EUR,6.6,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.0,%,2.04,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_ict_specialists_ths,Working IT specialists across all industries,2025,10450.8,thousand_persons,2.56,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.2,%,-24.14,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,0.9,%,-35.71,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,37.82,%,55.19,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_ict_services_balance_meur,Net IT services export balance,2025,5622.0,MIO_EUR,4.52,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_ict_services_exports_meur,IT & software services exported abroad,2025,13011.0,MIO_EUR,5.02,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,7390.0,MIO_EUR,5.42,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,7.8,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_ict_specialists_ths,Working IT specialists across all industries,2025,202.3,thousand_persons,-0.83,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FI,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.7,%,-37.04,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.4,%,-4.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,18.16,%,83.25,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_ict_services_balance_meur,Net IT services export balance,2025,-7187.0,MIO_EUR,-34.56,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_ict_services_exports_meur,IT & software services exported abroad,2025,25473.0,MIO_EUR,0.43,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,32659.0,MIO_EUR,6.36,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.9,%,2.08,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_ict_specialists_ths,Working IT specialists across all industries,2025,1427.8,thousand_persons,2.36,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.6,%,-10.34,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+FR,ihl_it_systems_postings_idx,Indeed Hiring Lab: IT Systems & Solutions job postings index (Feb 2020 = 100),2026-12,63.46,index_2020_02_100,-5.11,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+FR,ihl_software_postings_idx,Software development postings vs. Feb 2020,2026-12,50.57,index_2020_02_100,-8.04,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+FR,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,91.49,index_2020_02_100,-11.87,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.3,%,8.33,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,8.93,%,-8.97,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_ict_services_balance_meur,Net IT services export balance,2025,226.8,MIO_EUR,-49.67,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_ict_services_exports_meur,IT & software services exported abroad,2025,1636.7,MIO_EUR,-0.39,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,1409.9,MIO_EUR,18.23,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,2.5,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_ict_specialists_ths,Working IT specialists across all industries,2025,110.4,thousand_persons,2.99,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+GR,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.7,%,-22.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.2,%,-14.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,15.19,%,29.17,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_ict_services_balance_meur,Net IT services export balance,2025,941.0,MIO_EUR,1.26,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_ict_services_exports_meur,IT & software services exported abroad,2025,1880.4,MIO_EUR,5.57,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,939.3,MIO_EUR,10.25,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.9,%,-2.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_ict_specialists_ths,Working IT specialists across all industries,2025,82.7,thousand_persons,-0.84,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HR,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.3,%,-25.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.0,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,10.37,%,39.95,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_ict_services_balance_meur,Net IT services export balance,2025,890.3,MIO_EUR,9.04,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_ict_services_exports_meur,IT & software services exported abroad,2025,4302.7,MIO_EUR,3.81,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,3412.4,MIO_EUR,2.53,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.6,%,2.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_ict_specialists_ths,Working IT specialists across all industries,2025,212.5,thousand_persons,0.66,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+HU,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.8,%,5.88,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.3,%,8.33,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,19.64,%,31.81,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_ict_services_balance_meur,Net IT services export balance,2025,293485.0,MIO_EUR,11.2,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_ict_services_exports_meur,IT & software services exported abroad,2025,312834.0,MIO_EUR,11.06,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,19349.0,MIO_EUR,8.93,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,6.2,%,-1.59,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_ict_specialists_ths,Working IT specialists across all industries,2025,172.4,thousand_persons,-0.63,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.6,%,14.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IE,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,104.4,index_2020_02_100,-2.62,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.6,%,-5.88,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,16.4,%,100.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_ict_services_balance_meur,Net IT services export balance,2025,-7215.9,MIO_EUR,-11.54,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_ict_services_exports_meur,IT & software services exported abroad,2025,9501.8,MIO_EUR,13.39,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,16717.7,MIO_EUR,12.59,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,3.8,%,-5.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_ict_specialists_ths,Working IT specialists across all industries,2025,904.8,thousand_persons,-4.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.8,%,-10.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+IT,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,144.78,index_2020_02_100,-4.52,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.2,%,15.79,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,21.3,%,143.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_ict_services_balance_meur,Net IT services export balance,2024,1155.0,MIO_EUR,12.76,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_ict_services_exports_meur,IT & software services exported abroad,2024,2623.3,MIO_EUR,22.37,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,1634.5,MIO_EUR,11.33,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.7,%,7.55,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_ict_specialists_ths,Working IT specialists across all industries,2025,83.1,thousand_persons,7.09,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LT,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,2.2,%,10.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.2,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,33.61,%,41.64,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_ict_services_balance_meur,Net IT services export balance,2025,-6157.0,MIO_EUR,-69.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_ict_services_exports_meur,IT & software services exported abroad,2025,5912.0,MIO_EUR,1.48,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,12069.0,MIO_EUR,27.54,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,8.7,%,8.75,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_ict_specialists_ths,Working IT specialists across all industries,2025,28.5,thousand_persons,9.62,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+LU,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.3,%,-7.14,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,3.9,%,-4.88,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,33.21,%,44.02,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_ict_services_balance_meur,Net IT services export balance,2025,15525.7,MIO_EUR,-13.22,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_ict_services_exports_meur,IT & software services exported abroad,2025,44081.2,MIO_EUR,-5.84,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,28555.6,MIO_EUR,-1.28,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,7.2,%,2.86,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_ict_specialists_ths,Working IT specialists across all industries,2025,708.8,thousand_persons,3.57,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,4.8,%,-7.69,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NL,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,115.13,index_2020_02_100,-6.6,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,2.3,%,-8.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,28.89,%,39.09,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_ict_services_balance_meur,Net IT services export balance,2025,-6647.4,MIO_EUR,-66.92,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_ict_services_exports_meur,IT & software services exported abroad,2025,5684.4,MIO_EUR,16.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,12331.9,MIO_EUR,38.93,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.9,%,7.27,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_ict_specialists_ths,Working IT specialists across all industries,2025,171.1,thousand_persons,7.54,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+NO,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,3.0,%,-23.08,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,0.7,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,8.36,%,41.69,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_ict_services_balance_meur,Net IT services export balance,2025,5123.9,MIO_EUR,-13.39,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_ict_services_exports_meur,IT & software services exported abroad,2025,19579.0,MIO_EUR,7.07,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,14455.0,MIO_EUR,16.86,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.5,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_ict_specialists_ths,Working IT specialists across all industries,2025,778.8,thousand_persons,1.06,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PL,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,1.4,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.4,%,7.69,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,11.54,%,33.72,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_ict_services_balance_meur,Net IT services export balance,2025,3414.0,MIO_EUR,8.59,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_ict_services_exports_meur,IT & software services exported abroad,2025,5604.0,MIO_EUR,8.71,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,2190.0,MIO_EUR,8.9,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,5.4,%,3.85,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_ict_specialists_ths,Working IT specialists across all industries,2025,283.9,thousand_persons,8.32,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+PT,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,3.9,%,5.41,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,0.6,%,-14.29,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,5.21,%,69.71,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_ict_services_balance_meur,Net IT services export balance,2025,7134.3,MIO_EUR,12.81,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_ict_services_exports_meur,IT & software services exported abroad,2025,11539.7,MIO_EUR,13.49,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,4405.4,MIO_EUR,14.61,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,2.7,%,-3.57,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_ict_specialists_ths,Working IT specialists across all industries,2025,207.8,thousand_persons,-6.23,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+RO,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.7,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.8,%,-10.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,35.04,%,39.66,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_ict_services_balance_meur,Net IT services export balance,2025,3541.6,MIO_EUR,11.99,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_ict_services_exports_meur,IT & software services exported abroad,2025,24045.4,MIO_EUR,6.87,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,20503.9,MIO_EUR,6.04,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,8.9,%,3.49,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_ict_specialists_ths,Working IT specialists across all industries,2025,470.9,thousand_persons,4.48,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SE,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,3.0,%,-33.33,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_economy_vacancy_rate_pct,"Job vacancy rate in Industry, Construction & Services (NACE B-S, %)",2025-Q4,1.0,%,-9.09,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_enterprise_ai_adoption_pct,Companies using AI in daily operations,2025,18.0,%,66.98,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_ict_services_balance_meur,Net IT services export balance,2025,516.6,MIO_EUR,-10.82,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_ict_services_exports_meur,IT & software services exported abroad,2025,2105.4,MIO_EUR,0.02,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2025,1588.8,MIO_EUR,4.15,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2025,4.4,%,-4.35,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_ict_specialists_ths,Working IT specialists across all industries,2025,113.5,thousand_persons,-6.43,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+SK,eu_nace_j_vacancy_rate_pct,Unfilled seats rate in IT companies,2025-Q4,0.4,%,0.0,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,eu_ict_services_balance_meur,Net IT services export balance,2019,11789.0,MIO_EUR,,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,eu_ict_services_exports_meur,IT & software services exported abroad,2019,24358.3,MIO_EUR,,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,eu_ict_services_imports_meur,"Telecommunications, computer & information services imports (EUR million)",2019,12569.4,MIO_EUR,,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,eu_ict_specialists_share_pct,Share of IT specialists in total workforce,2019,5.6,%,,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,eu_ict_specialists_ths,Working IT specialists across all industries,2019,1807.0,thousand_persons,,eurostat,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+UK,ihl_data_postings_idx,Data & analytics job postings vs. Feb 2020,2026-12,48.34,index_2020_02_100,-11.74,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+UK,ihl_it_systems_postings_idx,Indeed Hiring Lab: IT Systems & Solutions job postings index (Feb 2020 = 100),2026-12,60.62,index_2020_02_100,-5.68,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+UK,ihl_software_postings_idx,Software development postings vs. Feb 2020,2026-12,61.43,index_2020_02_100,-2.72,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+UK,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,71.94,index_2020_02_100,-6.35,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+US,ihl_data_postings_idx,Data & analytics job postings vs. Feb 2020,2026-12,62.34,index_2020_02_100,7.08,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+US,ihl_it_systems_postings_idx,Indeed Hiring Lab: IT Systems & Solutions job postings index (Feb 2020 = 100),2026-12,79.04,index_2020_02_100,13.68,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+US,ihl_software_postings_idx,Software development postings vs. Feb 2020,2026-12,81.95,index_2020_02_100,21.79,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+US,ihl_total_postings_idx,Overall job market postings vs. Feb 2020,2026-12,107.13,index_2020_02_100,3.63,indeed_hiring_lab,Indeed Hiring Lab,CC BY 4.0,https://vector87.com/it-market/
+US,us_bls_emp_age_20_24_ths,"US civilian employment: ages 20 to 24 (thousand, SA)",2026-11,14801.0,thousand_persons,2.39,us_bls_oews,US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,us_bls_emp_total_16plus_ths,"US total civilian employment: ages 16 and over (thousand, SA)",2026-11,163637.0,thousand_persons,-0.08,us_bls_oews,US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,us_bls_naics5415_payrolls_ths,Employees in US IT services & software firms,2026-11,2351.1,thousand_persons,-1.28,us_bls_oews,US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,us_bls_youth_share_pct,"US early-career share of total employment (ages 20-24 / 16+, %)",2026-11,9.045,%,2.46,us_bls_oews,US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/

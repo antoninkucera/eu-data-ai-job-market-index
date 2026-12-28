@@ -1,0 +1,8 @@
+snapshot_date,role_id,role_label,cohort,sample_n,small_sample_flag,genai_required_pct,genai_mentioned_pct,reference_url
+2026-12-13,core_ai_benchmark,"Core AI roles (benchmark, 3 roles)",core_ai,628,False,62.58,79.78,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,analytics_engineer,Analytics Engineer,traditional_data,32,True,25.0,46.88,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,data_scientist,Data Scientist,traditional_data,195,False,30.26,46.15,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,data_architect,Data Architect,traditional_data,28,True,25.0,39.29,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,data_engineer,Data Engineer,traditional_data,208,False,24.04,36.06,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,data_analyst,Data Analyst,traditional_data,169,False,14.2,18.34,https://vector87.com/research/ai-skills-traditional-data-roles/
+2026-12-13,bi_developer,BI Developer,traditional_data,58,True,10.34,17.24,https://vector87.com/research/ai-skills-traditional-data-roles/

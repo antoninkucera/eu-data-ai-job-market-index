@@ -1,0 +1,23 @@
+geo_code,period,value_thousands,index_2019_100,yoy_change_pct,scope,source,license,reference_url
+EU27,2019,7880.4,100.0,,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2020,8442.4,107.1,7.13,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2021,8920.3,113.2,5.66,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2022,9370.1,118.9,5.04,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2023,9749.5,123.7,4.05,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2024,10189.9,129.3,4.52,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+EU27,2025,10450.8,132.6,2.56,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2019,213.8,100.0,,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2020,219.8,102.8,2.81,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2021,240.6,112.5,9.46,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2022,232.9,108.9,-3.2,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2023,217.9,101.9,-6.44,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2024,234.6,109.7,7.66,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+CZ,2025,248.2,116.1,5.8,Employed ICT specialists across all industries incl. self-employed,Eurostat,CC BY 4.0,https://vector87.com/it-market/
+US,2019-11,2218.9,100.0,,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2020-11,2208.3,99.5,-0.48,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2021-11,2377.8,107.2,7.68,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2022-11,2482.9,111.9,4.42,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2023-11,2451.1,110.5,-1.28,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2024-11,2429.2,109.5,-0.89,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2025-11,2381.5,107.3,-1.96,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/
+US,2026-11,2351.1,106.0,-1.28,Computer systems design & related services payroll employees (Nov),US Bureau of Labor Statistics,Public Domain,https://vector87.com/it-market/

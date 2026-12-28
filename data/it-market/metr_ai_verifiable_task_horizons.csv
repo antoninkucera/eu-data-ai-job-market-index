@@ -1,0 +1,19 @@
+model_key,model_label,release_date,is_sota,p80_reliable_minutes,p50_horizon_minutes,source,license,reference_url
+gpt2,Gpt2,2019-02-14,True,0.013,0.054,METR,CC BY 4.0,https://vector87.com/it-market/
+davinci_002,Davinci 002,2020-05-28,True,0.056,0.144,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_3_5_turbo_instruct,GPT 3.5 Turbo Instruct,2022-03-15,True,0.255,0.599,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_4,GPT 4,2023-03-14,True,0.89,3.987,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_4_1106_inspect,GPT 4.1106,2023-11-06,True,0.783,4.045,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_4o_inspect,GPT 4o,2024-05-13,True,1.267,6.991,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_3_5_sonnet_20240620_inspect,Claude 3.5 Sonnet,2024-06-20,True,1.672,11.395,METR,CC BY 4.0,https://vector87.com/it-market/
+o1_preview,o1 Preview,2024-09-12,True,4.421,20.327,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_3_5_sonnet_20241022_inspect,Claude 3.5 Sonnet,2024-10-22,True,2.596,20.523,METR,CC BY 4.0,https://vector87.com/it-market/
+o1_inspect,o1,2024-12-05,True,7.09,38.832,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_3_7_sonnet_inspect,Claude 3.7 Sonnet,2025-02-24,True,12.092,60.389,METR,CC BY 4.0,https://vector87.com/it-market/
+o3_inspect,o3,2025-04-16,True,29.982,119.733,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_5_2025_08_07_inspect,GPT 5.2025.08.07,2025-08-07,True,38.312,203.013,METR,CC BY 4.0,https://vector87.com/it-market/
+gemini_3_pro,Gemini 3 Pro,2025-11-18,True,54.143,224.326,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_opus_4_5_inspect,Claude Opus 4.5,2025-11-24,True,49.431,292.995,METR,CC BY 4.0,https://vector87.com/it-market/
+gpt_5_2,GPT 5.2,2025-12-11,True,66.003,352.249,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_opus_4_6_inspect,Claude Opus 4.6,2026-02-05,True,69.875,718.807,METR,CC BY 4.0,https://vector87.com/it-market/
+claude_mythos_preview_early_inspect,Claude Mythos Preview Early,2026-04-07,True,185.912,1044.78,METR,CC BY 4.0,https://vector87.com/it-market/
